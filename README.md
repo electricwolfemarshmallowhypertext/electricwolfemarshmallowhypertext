@@ -33,6 +33,14 @@ A context-governance runtime for AI agents that makes memory, policies, evaluati
 Fixed checkpoint ingestion so structured tool-call messages retain tool_calls, tool_call_id, and name instead of being reduced to plain text, preserving file operations and graph-memory extraction across API and MCP paths.  
 → [#84](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84)
 
+**Structured message change detection**  
+Fixed a memory caching bug that caused changes to AI decisions to be ignored when edited messages remained the same length.  
+→ [#97](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97)
+
+**Session resume accuracy**  
+Fixed a checkpoint recovery bug that caused AI sessions to resume with outdated memory instead of their latest saved decisions.  
+→ [#102](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/102)
+
 ### Microsoft Agent Governance Toolkit
 
 **AgentMesh audit integrity**  
