@@ -2,10 +2,11 @@
 
 **Creative Technologist 👽 Multidisciplinary Nerd**
 
-My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development.
+My work spans digital experiences: creative visual/web design, AI systems, memory, context,  
+governance, and full-stack product development.
 
 <p align="center">
-  <img src="./assets/signal.svg" width="100%" alt="Creative technologist. Multidisciplinary nerd." />
+  <img src="./assets/signal-matched.svg" width="100%" alt="Creative technologist. Multidisciplinary nerd." />
 </p>
 
 <br />
