@@ -8,6 +8,8 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
   <img src="./assets/signal.svg" width="100%" alt="Creative technologist. Multidisciplinary nerd." />
 </p>
 
+<br />
+
 ## Links
 
 [Personal](https://electricwolfemarshmallowhypertext.xyz/) ·
@@ -18,6 +20,8 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 [ORCID](https://orcid.org/0009-0008-8627-6150) ·
 [Google Scholar](https://scholar.google.com/citations?user=2vvZO1cAAAAJ&hl=en)
 
+<br />
+
 ## Proof of work
 
 <p align="center">
@@ -26,6 +30,8 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 
 <sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Upstream merge count verified December 9, 2026; contribution snapshot date is shown in the graphic.</sub>
 
+<br />
+
 **What I bring to a difficult problem**
 
 - Creative visual and web design informed by systems thinking and human experience.
@@ -33,6 +39,8 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 - Debugging and reliability work across state integrity, concurrency, persistence, and recovery.
 - Deterministic governance, auditable execution, and verification at system boundaries.
 - Applied research connecting engineering, persistent identity, continuity, and human–AI interaction.
+
+<br />
 
 ## Things I'm working on
 
@@ -62,9 +70,13 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
   </tr>
 </table>
 
+<br />
+
 <p align="center">
   <img src="./assets/architecture.svg" width="100%" alt="Animated systems architecture signal flow." />
 </p>
+
+<br />
 
 ## Open source
 
@@ -74,6 +86,7 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 | Microsoft Agent Governance Toolkit | Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input&nbsp;safety. | Agent governance, audit integrity, runtime reliability &amp;&nbsp;compliance | [#4096](https://github.com/microsoft/agent-governance-toolkit/pull/4096) · [#4135](https://github.com/microsoft/agent-governance-toolkit/pull/4135) · [#4138](https://github.com/microsoft/agent-governance-toolkit/pull/4138) · [#4140](https://github.com/microsoft/agent-governance-toolkit/pull/4140) · [#4147](https://github.com/microsoft/agent-governance-toolkit/pull/4147) · [#4148](https://github.com/microsoft/agent-governance-toolkit/pull/4148) · [#3719](https://github.com/microsoft/agent-governance-toolkit/pull/3719) · [#3645](https://github.com/microsoft/agent-governance-toolkit/pull/3645) · [#969](https://github.com/microsoft/agent-governance-toolkit/pull/969) |
 | Nanocoder | Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection. | Provider configuration & reliability | [Merged PR #477](https://github.com/Nano-Collective/nanocoder/pull/477) |
 
+<br />
 
 ## Research
 
@@ -92,11 +105,15 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
   <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6927678"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-6-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-6-centered-light.svg" /><img src="./assets/research-6-centered-light.svg" width="32%" alt="Canon Omissions: Ten Foundational Papers and the Questions They Deferred — Examines how foundational AI papers deferred questions of identity, memory, ownership, and consent, creating a gap between capability and accountability." /></picture></a>
 </p>
 
+<br />
+
 ## Also in the workflow...
 
 [Yare](https://github.com/electricwolfemarshmallowhypertext/Yare) — Shared work memory that preserves evidence across AI agent handoffs.  
 [Terminal Fart](https://github.com/electricwolfemarshmallowhypertext/terminalfart) — When your terminal fails, it rips one.  
 [Parp](https://github.com/electricwolfemarshmallowhypertext/parp) — Adaptive memory retrieval that evolves with the structure of its memory pool.
+
+<br />
 
 ## Stack
 
