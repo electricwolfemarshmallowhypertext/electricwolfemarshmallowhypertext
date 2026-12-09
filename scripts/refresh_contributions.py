@@ -72,7 +72,9 @@ def render(calendar, stack, proof):
             y = 340 + day["weekday"] * 17.5
             count = day["contributionCount"]
             color = PALETTE[day["contributionLevel"]]
-            out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="13" height="13.5" rx="2" fill="{color}"><title>{date}: {count} contributions</title></rect>')
+            motion = (f' class="activity-cell" style="animation-delay:-{7-col*.12:.2f}s"'
+                      if count > 0 else "")
+            out.append(f'<rect{motion} x="{x:.1f}" y="{y:.1f}" width="13" height="13.5" rx="2" fill="{color}"><title>{date}: {count} contributions</title></rect>')
     for row, name in ((1, "M"), (3, "W"), (5, "F")):
         out.append(f'<text x="24" y="{350 + row * 17.5:.1f}" class="month">{name}</text>')
     out.append(f'<text x="24" y="481" class="muted">GitHub GraphQL · {period}</text>')
@@ -96,7 +98,7 @@ def render(calendar, stack, proof):
 
 def main():
     assets = ROOT / "assets"
-    stack_path, proof_path = assets / "stack.svg", assets / "proof.svg"
+    stack_path, proof_path = assets / "stack-animated.svg", assets / "proof.svg"
     stack, proof = render(fetch_calendar(), stack_path.read_text(), proof_path.read_text())
     stack_path.write_text(stack)
     proof_path.write_text(proof)

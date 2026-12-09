@@ -39,19 +39,25 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 <table>
   <tr>
     <td width="33%" valign="top">
+      <br />
       <sub>01 / RUNTIME GOVERNANCE</sub>
       <h3><a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/">Gov-Substrate</a></h3>
       <p>Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary. <a href="https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision">Research paper ›</a></p>
+      <br />
     </td>
     <td width="33%" valign="top">
+      <br />
       <sub>02 / STATEFUL INTELLIGENCE</sub>
       <h3><a href="https://coexi.ai/">Coexi</a></h3>
       <p>Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last.</p>
+      <br />
     </td>
     <td width="33%" valign="top">
+      <br />
       <sub>03 / CONTEXT GOVERNANCE</sub>
       <h3><a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime">AgentMD Runtime</a></h3>
       <p>A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable.</p>
+      <br />
     </td>
   </tr>
 </table>
@@ -95,7 +101,7 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 ## Stack
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Technical repertoire: Creative &amp; Design — Figma, Adobe CC, Webflow, WordPress; Development — Python, TypeScript, JavaScript, HTML, CSS; AI &amp; Intelligence — OpenAI, Anthropic, MCP, ChromaDB; Infrastructure — FastAPI, Docker, PostgreSQL, Redis, GitHub Actions; GitHub contribution activity for the last 12 months." />
+  <img src="./assets/stack-animated.svg" width="100%" alt="Technical repertoire: Creative &amp; Design — Figma, Adobe CC, Webflow, WordPress; Development — Python, TypeScript, JavaScript, HTML, CSS; AI &amp; Intelligence — OpenAI, Anthropic, MCP, ChromaDB; Infrastructure — FastAPI, Docker, PostgreSQL, Redis, GitHub Actions; GitHub contribution activity for the last 12 months." />
 </p>
 
 <sub>Activity: [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Calendar source and snapshot date are shown in the graphic. Icons: Simple Icons and Chroma.</sub>

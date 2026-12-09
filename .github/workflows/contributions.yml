@@ -28,9 +28,9 @@ jobs:
           python3 scripts/refresh_contributions.py
       - name: Publish refreshed graphics
         run: |
-          git diff --quiet -- assets/proof.svg assets/stack.svg && exit 0
+          git diff --quiet -- assets/proof.svg assets/stack-animated.svg && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/proof.svg assets/stack.svg
+          git add assets/proof.svg assets/stack-animated.svg
           git commit -m "Refresh GitHub contribution graphics"
           git push
