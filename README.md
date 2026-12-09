@@ -5,7 +5,7 @@
 My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development.
 
 <p align="center">
-  <img src="./assets/signal.svg" width="100%" alt="Design, intelligence, and governance — interconnected systems graphic." />
+  <img src="./assets/signal.svg" width="100%" alt="Creative technologist. Multidisciplinary nerd." />
 </p>
 
 ## Links
@@ -56,12 +56,16 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
   </tr>
 </table>
 
+<p align="center">
+  <img src="./assets/architecture.svg" width="100%" alt="Animated systems architecture signal flow." />
+</p>
+
 ## Open source
 
 | Project | Contribution | Engineering area | Pull requests |
 | :--- | :--- | :--- | :--- |
 | TokenMizer | Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. | Memory, persistence & session recovery | [#84](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84) · [#97](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97) · [#102](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/102) |
-| Microsoft Agent Governance Toolkit | Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety. | Agent governance, audit integrity, runtime reliability & compliance | [#4096](https://github.com/microsoft/agent-governance-toolkit/pull/4096) · [#4135](https://github.com/microsoft/agent-governance-toolkit/pull/4135) · [#4138](https://github.com/microsoft/agent-governance-toolkit/pull/4138) · [#4140](https://github.com/microsoft/agent-governance-toolkit/pull/4140) · [#4147](https://github.com/microsoft/agent-governance-toolkit/pull/4147) · [#4148](https://github.com/microsoft/agent-governance-toolkit/pull/4148) · [#3719](https://github.com/microsoft/agent-governance-toolkit/pull/3719) · [#3645](https://github.com/microsoft/agent-governance-toolkit/pull/3645) · [#969](https://github.com/microsoft/agent-governance-toolkit/pull/969) |
+| Microsoft Agent Governance Toolkit | Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input&nbsp;safety. | Agent governance, audit integrity, runtime reliability &amp;&nbsp;compliance | [#4096](https://github.com/microsoft/agent-governance-toolkit/pull/4096) · [#4135](https://github.com/microsoft/agent-governance-toolkit/pull/4135) · [#4138](https://github.com/microsoft/agent-governance-toolkit/pull/4138) · [#4140](https://github.com/microsoft/agent-governance-toolkit/pull/4140) · [#4147](https://github.com/microsoft/agent-governance-toolkit/pull/4147) · [#4148](https://github.com/microsoft/agent-governance-toolkit/pull/4148) · [#3719](https://github.com/microsoft/agent-governance-toolkit/pull/3719) · [#3645](https://github.com/microsoft/agent-governance-toolkit/pull/3645) · [#969](https://github.com/microsoft/agent-governance-toolkit/pull/969) |
 | Nanocoder | Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection. | Provider configuration & reliability | [Merged PR #477](https://github.com/Nano-Collective/nanocoder/pull/477) |
 
 
@@ -84,16 +88,16 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 
 ## Also in the workflow...
 
-| Research & engineering focus | Current work |
-| --- | --- |
-| Runtime governance | [Gov-Substrate](https://github.com/electricwolfemarshmallowhypertext/gov-substrate/) · Agent access, change, and transmission boundaries |
-| Stateful intelligence | [Coexi](https://coexi.ai/) · Persistent identity and deterministic safety |
-| Context governance | [AgentMD Runtime](https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime) · Executable memory, policies, evaluations, and receipts |
+| Project | What it does |
+| :--- | :--- |
+| [Yare](https://github.com/electricwolfemarshmallowhypertext/Yare) | Shared work memory that preserves evidence across AI agent handoffs. |
+| [Terminal Fart](https://github.com/electricwolfemarshmallowhypertext/terminalfart) | When your terminal fails, it rips one. |
+| [Parp](https://github.com/electricwolfemarshmallowhypertext/parp) | Adaptive memory retrieval that evolves with the structure of its memory pool. |
 
 ## Stack
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Animated stack diagram: Python, FastAPI, Uvicorn, PyYAML, cryptography, pytest, Chroma, SQLite, PostgreSQL, Redis, Docker and GitHub Actions." />
+  <img src="./assets/stack.svg" width="100%" alt="Technical repertoire: Creative &amp; Design — Figma, Adobe CC, Webflow, WordPress; Development — Python, TypeScript, JavaScript, HTML, CSS; AI &amp; Intelligence — OpenAI, Anthropic, MCP, ChromaDB; Infrastructure — FastAPI, Docker, PostgreSQL, Redis, GitHub Actions; verified public upstream merge activity." />
 </p>
 
-<sub>Technologies represented in [Gov-Substrate](https://github.com/electricwolfemarshmallowhypertext/gov-substrate/) and [AgentMD Runtime](https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime). Animation is an illustrative signal flow, not contribution data.</sub>
+<sub>Activity: [public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [Full GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Icons: Simple Icons and Chroma.</sub>
