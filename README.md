@@ -41,7 +41,8 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
     <td width="33%" valign="top">
       <sub>01 / RUNTIME GOVERNANCE</sub>
       <h3><a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/">Gov-Substrate</a></h3>
-      <p>Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary. Research paper: <a href="https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision">Governance as Substrate: Engineering Patterns for Resilient Collective Systems</a></p>
+      <p>Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary.</p>
+      <p><a href="https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision">Research paper ›</a></p>
     </td>
     <td width="33%" valign="top">
       <sub>02 / STATEFUL INTELLIGENCE</sub>
