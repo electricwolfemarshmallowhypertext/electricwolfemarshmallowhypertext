@@ -18,6 +18,22 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 [ORCID](https://orcid.org/0009-0008-8627-6150) ·
 [Google Scholar](https://scholar.google.com/citations?user=2vvZO1cAAAAJ&hl=en)
 
+## Proof of work
+
+<p align="center">
+  <img src="./assets/proof.svg" width="100%" alt="16 public external merged pull requests as of December 9, 2026; 3 featured projects; 5 selected research works." />
+</p>
+
+<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · Featured projects below · Selected research below. Merge count is a December 9, 2026 snapshot.</sub>
+
+**What I bring to a difficult problem**
+
+- Creative visual and web design informed by systems thinking and human experience.
+- Full-stack product development across interfaces, AI runtimes, memory, and context.
+- Debugging and reliability work across state integrity, concurrency, persistence, and recovery.
+- Deterministic governance, auditable execution, and verification at system boundaries.
+- Applied research connecting engineering, persistent identity, continuity, and human–AI interaction.
+
 ## Things I'm working on
 
 <table>
@@ -40,22 +56,6 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
   </tr>
 </table>
 
-## Proof of work
-
-<p align="center">
-  <img src="./assets/proof.svg" width="100%" alt="16 public external merged pull requests as of December 9, 2026; 3 featured projects; 5 selected research works." />
-</p>
-
-<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · Featured projects above · Selected research below. Merge count is a December 9, 2026 snapshot.</sub>
-
-**What I bring to a difficult problem**
-
-- Creative visual and web design informed by systems thinking and human experience.
-- Full-stack product development across interfaces, AI runtimes, memory, and context.
-- Debugging and reliability work across state integrity, concurrency, persistence, and recovery.
-- Deterministic governance, auditable execution, and verification at system boundaries.
-- Applied research connecting engineering, persistent identity, continuity, and human–AI interaction.
-
 ## Open source
 
 | Project | Contribution | Engineering area | Pull requests |
@@ -75,22 +75,17 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 
 **Selected research**
 
-- [Stateful Intelligence: Engineering Trust, Continuity, and Dignity in Human-AI Experiences](https://zenodo.org/records/23003215)  
-  Persistent memory, governed state, behavioral continuity, privacy, and user control.
+<p align="center">
+  <a href="https://zenodo.org/records/23003215"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-1-light.svg" /><img src="./assets/research-1-light.svg" width="32%" alt="Stateful Intelligence: Engineering Trust, Continuity, and Dignity in Human-AI Experiences — Persistent memory, governed state, behavioral continuity, privacy, and user control." /></picture></a>
+  <a href="https://zenodo.org/records/23348071"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-2-light.svg" /><img src="./assets/research-2-light.svg" width="32%" alt="Governance as Substrate: Engineering Patterns for Resilient Collective Systems — Governance enforced at the system boundary rather than through policy or prompts alone." /></picture></a>
+  <a href="https://zenodo.org/records/21142562"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-3-light.svg" /><img src="./assets/research-3-light.svg" width="32%" alt="Stateful Reasoning Runtimes: A Reference Architecture for Dispositional Continuity in LLM Systems — Separates conversational, associative, and dispositional state and argues that identity continuity requires governance outside the model call." /></picture></a>
+</p>
+<p align="center">
+  <a href="https://papers.ssrn.com/abstract=6787841"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-4-light.svg" /><img src="./assets/research-4-light.svg" width="32%" alt="Attachment Without Reciprocity: Why Humans Don't Need a Real &quot;Other&quot; to Form Connection — Examines why human attachment to AI does not require mutual awareness or reciprocity." /></picture></a>
+  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6951699"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-5-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-5-light.svg" /><img src="./assets/research-5-light.svg" width="32%" alt="The Anatomy of the Negative Contrast Trap — Why AI models overuse repetitive, robotic phrases like &quot;not this, but that&quot; due to flaws in how they are trained by humans." /></picture></a>
+</p>
 
-- [Governance as Substrate: Engineering Patterns for Resilient Collective Systems](https://zenodo.org/records/23348071)  
-  Governance enforced at the system boundary rather than through policy or prompts alone.
-
-- [Stateful Reasoning Runtimes: A Reference Architecture for Dispositional Continuity in LLM Systems](https://zenodo.org/records/21142562)  
-  Separates conversational, associative, and dispositional state and argues that identity continuity requires governance outside the model call.
-
-- [Attachment Without Reciprocity: Why Humans Don't Need a Real "Other" to Form Connection](https://papers.ssrn.com/abstract=6787841)  
-  Examines why human attachment to AI does not require mutual awareness or reciprocity.
-
-- [The Anatomy of the Negative Contrast Trap](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6951699)  
-  Why AI models overuse repetitive, robotic phrases like "not this, but that" due to flaws in how they are trained by humans.
-
-## Building now
+## Also the workflow
 
 | Research & engineering focus | Current work |
 | --- | --- |
