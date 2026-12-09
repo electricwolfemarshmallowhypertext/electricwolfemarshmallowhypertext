@@ -3,7 +3,7 @@
   <desc id="desc">Examines why human attachment to AI does not require mutual awareness or reciprocity.</desc>
   <rect x="1" y="1" width="318" height="242" rx="8" fill="none" stroke="#8B949E" stroke-width="2"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="20" y="30" font-size="17" font-weight="700" fill="#79C0FF"><tspan x="20" dy="0">Attachment Without</tspan><tspan x="20" dy="21">Reciprocity: Why Humans Don't</tspan><tspan x="20" dy="21">Need a Real &quot;Other&quot; to Form</tspan><tspan x="20" dy="21">Connection</tspan></text>
-    <text x="20" y="145" font-size="15" fill="#D0D7DE"><tspan x="20" dy="0">Examines why human attachment to AI</tspan><tspan x="20" dy="19">does not require mutual awareness or</tspan><tspan x="20" dy="19">reciprocity.</tspan></text>
+    <text x="20" y="62.5" font-size="17" font-weight="700" fill="#79C0FF"><tspan x="20" dy="0">Attachment Without</tspan><tspan x="20" dy="21">Reciprocity: Why Humans Don't</tspan><tspan x="20" dy="21">Need a Real &quot;Other&quot; to</tspan><tspan x="20" dy="21">Form Connection</tspan></text>
+    <text x="20" y="153.5" font-size="15" fill="#D0D7DE"><tspan x="20" dy="0">Examines why human attachment to AI</tspan><tspan x="20" dy="19">does not require mutual awareness</tspan><tspan x="20" dy="19">or reciprocity.</tspan></text>
   </g>
 </svg>
