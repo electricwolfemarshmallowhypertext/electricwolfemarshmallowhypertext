@@ -88,11 +88,9 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 
 ## Also in the workflow...
 
-| Project | What it does |
-| :--- | :--- |
-| [Yare](https://github.com/electricwolfemarshmallowhypertext/Yare) | Shared work memory that preserves evidence across AI agent handoffs. |
-| [Terminal Fart](https://github.com/electricwolfemarshmallowhypertext/terminalfart) | When your terminal fails, it rips one. |
-| [Parp](https://github.com/electricwolfemarshmallowhypertext/parp) | Adaptive memory retrieval that evolves with the structure of its memory pool. |
+[Yare](https://github.com/electricwolfemarshmallowhypertext/Yare) — Shared work memory that preserves evidence across AI agent handoffs.  
+[Terminal Fart](https://github.com/electricwolfemarshmallowhypertext/terminalfart) — When your terminal fails, it rips one.  
+[Parp](https://github.com/electricwolfemarshmallowhypertext/parp) — Adaptive memory retrieval that evolves with the structure of its memory pool.
 
 ## Stack
 
