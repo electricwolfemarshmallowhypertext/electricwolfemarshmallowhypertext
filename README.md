@@ -11,7 +11,7 @@ governance, and full-stack product development.
 
 <br />
 
-## Links
+## Places to go...
 
 [Personal](https://electricwolfemarshmallowhypertext.xyz/) ·
 [Coexi](https://coexi.ai/) ·
@@ -19,7 +19,6 @@ governance, and full-stack product development.
 [LinkedIn](https://linkedin.com/in/saytionne) ·
 [ResearchGate](https://www.researchgate.net/profile/Tionne-Smith) ·
 [ORCID](https://orcid.org/0009-0008-8627-6150) ·
-[Google Scholar](https://scholar.google.com/citations?user=2vvZO1cAAAAJ&hl=en)
 
 <br />
 
