@@ -3,7 +3,6 @@ import datetime as dt
 import json
 import os
 from pathlib import Path
-import re
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
@@ -37,7 +36,7 @@ def fetch_calendar():
         raise RuntimeError("GitHub GraphQL rejected the contribution query")
     return result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 
-def render(calendar, stack, proof):
+def render(calendar, stack):
     weeks = calendar["weeks"]
     total = calendar["totalContributions"]
     days = [day for week in weeks for day in week["contributionDays"]]
@@ -85,23 +84,14 @@ def render(calendar, stack, proof):
     if stack.count(MARKER) != 1:
         raise ValueError("Stack layout changed")
     stack = stack.split(MARKER, 1)[0] + "\n".join(out) + "\n"
-    proof, n = re.subn(r'(<text x="28" y="187" font-size="70" font-weight="700">)[0-9,]+(</text>)',
-                       lambda m: m[1] + f"{total:,}" + m[2], proof)
-    if n != 1:
-        raise ValueError("Proof layout changed")
-    proof, n = re.subn(r'WORK / \d{4}\.\d{2}\.\d{2}', "WORK / " + stamp.replace("-", "."), proof)
-    if n != 1:
-        raise ValueError("Proof date missing")
     ET.fromstring(stack)
-    ET.fromstring(proof)
-    return stack, proof
+    return stack
 
 def main():
     assets = ROOT / "assets"
-    stack_path, proof_path = assets / "stack-animated.svg", assets / "proof.svg"
-    stack, proof = render(fetch_calendar(), stack_path.read_text(), proof_path.read_text())
+    stack_path = assets / "stack-animated.svg"
+    stack = render(fetch_calendar(), stack_path.read_text())
     stack_path.write_text(stack)
-    proof_path.write_text(proof)
 
 if __name__ == "__main__":
     main()

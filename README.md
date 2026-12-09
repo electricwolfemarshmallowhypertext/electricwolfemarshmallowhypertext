@@ -25,10 +25,10 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 ## Proof of work
 
 <p align="center">
-  <img src="./assets/proof.svg" width="100%" alt="GitHub contributions in the last year; 16 public external merged pull requests; 6 selected research works." />
+  <img src="./assets/proof-animated.svg" width="100%" alt="10,934 GitHub contributions in the last year; 16 public external merged pull requests; 6 selected research works. December 9, 2026 snapshot." />
 </p>
 
-<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Upstream merge count verified December 9, 2026; contribution snapshot date is shown in the graphic.</sub>
+<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Proof metrics are fixed December 9, 2026 snapshots.</sub>
 
 <br />
 
