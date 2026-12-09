@@ -21,10 +21,10 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 ## Proof of work
 
 <p align="center">
-  <img src="./assets/proof.svg" width="100%" alt="10,934 GitHub contributions in the last year; 16 public external merged pull requests; 6 selected research works. December 9, 2026 snapshot." />
+  <img src="./assets/proof.svg" width="100%" alt="GitHub contributions in the last year; 16 public external merged pull requests; 6 selected research works." />
 </p>
 
-<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Counts are December 9, 2026 snapshots.</sub>
+<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Upstream merge count verified December 9, 2026; contribution snapshot date is shown in the graphic.</sub>
 
 **What I bring to a difficult problem**
 
@@ -97,7 +97,7 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 ## Stack
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Technical repertoire: Creative &amp; Design — Figma, Adobe CC, Webflow, WordPress; Development — Python, TypeScript, JavaScript, HTML, CSS; AI &amp; Intelligence — OpenAI, Anthropic, MCP, ChromaDB; Infrastructure — FastAPI, Docker, PostgreSQL, Redis, GitHub Actions; GitHub contribution activity from the December 9, 2026 profile snapshot." />
+  <img src="./assets/stack.svg" width="100%" alt="Technical repertoire: Creative &amp; Design — Figma, Adobe CC, Webflow, WordPress; Development — Python, TypeScript, JavaScript, HTML, CSS; AI &amp; Intelligence — OpenAI, Anthropic, MCP, ChromaDB; Infrastructure — FastAPI, Docker, PostgreSQL, Redis, GitHub Actions; GitHub contribution activity for the last 12 months." />
 </p>
 
-<sub>Activity: [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · December 9, 2026 profile screenshot; activity levels reproduced from the graph. Icons: Simple Icons and Chroma.</sub>
+<sub>Activity: [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Calendar source and snapshot date are shown in the graphic. Icons: Simple Icons and Chroma.</sub>
