@@ -21,7 +21,7 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 ## Proof of work
 
 <p align="center">
-  <img src="./assets/proof.svg" width="100%" alt="16 public external merged pull requests as of December 9, 2026; 3 featured projects; 5 selected research works." />
+  <img src="./assets/proof.svg" width="100%" alt="16 public external merged pull requests as of December 9, 2026; 3 featured projects; 6 selected research works." />
 </p>
 
 <sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · Featured projects below · Selected research below. Merge count is a December 9, 2026 snapshot.</sub>
@@ -41,8 +41,7 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
     <td width="33%" valign="top">
       <sub>01 / RUNTIME GOVERNANCE</sub>
       <h3><a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/">Gov-Substrate</a></h3>
-      <p>Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary.</p>
-      <p><a href="https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision">Research paper ›</a></p>
+      <p>Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary. <a href="https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision">Research paper ›</a></p>
     </td>
     <td width="33%" valign="top">
       <sub>02 / STATEFUL INTELLIGENCE</sub>
@@ -60,15 +59,11 @@ My work spans digital experiences: creative visual/web design, AI systems, memor
 ## Open source
 
 | Project | Contribution | Engineering area | Pull requests |
-| --- | --- | --- | --- |
-| TokenMizer | **Checkpoint tool-call preservation**<br>Fixed checkpoint ingestion so structured tool-call messages retain tool_calls, tool_call_id, and name instead of being reduced to plain text, preserving file operations and graph-memory extraction across API and MCP paths. | Tool-call persistence | [#84](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84) |
-| TokenMizer | **Structured message change detection**<br>Fixed a memory caching bug that caused changes to AI decisions to be ignored when edited messages remained the same length. | Memory integrity | [#97](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97) |
-| TokenMizer | **Session resume accuracy**<br>Fixed a checkpoint recovery bug that caused AI sessions to resume with outdated memory instead of their latest saved decisions. | Session recovery | [#102](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/102) |
-| Microsoft Agent Governance Toolkit | **AgentMesh audit integrity**<br>Improved audit correctness and performance across exports, Merkle-root consistency, failed-append atomicity, concurrent readers, chain/index/service state consistency, and indexed-read performance. | Audit integrity & concurrency | [#4096](https://github.com/microsoft/agent-governance-toolkit/pull/4096) · [#4135](https://github.com/microsoft/agent-governance-toolkit/pull/4135) · [#4138](https://github.com/microsoft/agent-governance-toolkit/pull/4138) · [#4140](https://github.com/microsoft/agent-governance-toolkit/pull/4140) · [#4147](https://github.com/microsoft/agent-governance-toolkit/pull/4147) · [#4148](https://github.com/microsoft/agent-governance-toolkit/pull/4148) |
-| Microsoft Agent Governance Toolkit | **EU AI Act compliance**<br>Updated applicability guidance for Regulation (EU) 2026/1744, including revised high-risk system timelines. | AI regulatory guidance | [#3719](https://github.com/microsoft/agent-governance-toolkit/pull/3719) |
-| Microsoft Agent Governance Toolkit | **Hypervisor API**<br>Made the session API synchronous where appropriate and tightened Saga failure handling and regression coverage. | Runtime API & failure handling | [#3645](https://github.com/microsoft/agent-governance-toolkit/pull/3645) |
-| Microsoft Agent Governance Toolkit | **`agt verify` runtime evidence**<br>Extended verification toward evidence-backed runtime posture with safer parsing, path validation, and file-size protections. | Runtime verification & input safety | [#969](https://github.com/microsoft/agent-governance-toolkit/pull/969) |
-| Nanocoder | **Provider initialization reliability**<br>Fixed a post-configuration state bug where a stale provider preference caused initialization to fail after rewriting the active config; restored successful provider resolution without changing the explicit-provider contract. | Provider state & configuration | [Merged PR #477](https://github.com/Nano-Collective/nanocoder/pull/477) |
+| :--- | :--- | :--- | :--- |
+| TokenMizer | Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. | Memory, persistence & session recovery | [#84](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84) · [#97](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97) · [#102](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/102) |
+| Microsoft Agent Governance Toolkit | Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety. | Agent governance, audit integrity, runtime reliability & compliance | [#4096](https://github.com/microsoft/agent-governance-toolkit/pull/4096) · [#4135](https://github.com/microsoft/agent-governance-toolkit/pull/4135) · [#4138](https://github.com/microsoft/agent-governance-toolkit/pull/4138) · [#4140](https://github.com/microsoft/agent-governance-toolkit/pull/4140) · [#4147](https://github.com/microsoft/agent-governance-toolkit/pull/4147) · [#4148](https://github.com/microsoft/agent-governance-toolkit/pull/4148) · [#3719](https://github.com/microsoft/agent-governance-toolkit/pull/3719) · [#3645](https://github.com/microsoft/agent-governance-toolkit/pull/3645) · [#969](https://github.com/microsoft/agent-governance-toolkit/pull/969) |
+| Nanocoder | Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection. | Provider configuration & reliability | [Merged PR #477](https://github.com/Nano-Collective/nanocoder/pull/477) |
+
 
 ## Research
 
@@ -84,9 +79,10 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 <p align="center">
   <a href="https://papers.ssrn.com/abstract=6787841"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-4-light.svg" /><img src="./assets/research-4-light.svg" width="32%" alt="Attachment Without Reciprocity: Why Humans Don't Need a Real &quot;Other&quot; to Form Connection — Examines why human attachment to AI does not require mutual awareness or reciprocity." /></picture></a>
   <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6951699"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-5-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-5-light.svg" /><img src="./assets/research-5-light.svg" width="32%" alt="The Anatomy of the Negative Contrast Trap — Why AI models overuse repetitive, robotic phrases like &quot;not this, but that&quot; due to flaws in how they are trained by humans." /></picture></a>
+  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6927678"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-6-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-6-light.svg" /><img src="./assets/research-6-light.svg" width="32%" alt="Canon Omissions: Ten Foundational Papers and the Questions They Deferred — Examines how foundational AI papers deferred questions of identity, memory, ownership, and consent, creating a gap between capability and accountability." /></picture></a>
 </p>
 
-## Also the workflow
+## Also in the workflow...
 
 | Research & engineering focus | Current work |
 | --- | --- |
