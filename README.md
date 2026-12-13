@@ -32,7 +32,7 @@ governance, and full-stack product development.
 ## Proof of work
 
 <p align="center">
-  <img src="./assets/proof-animated.svg" width="100%" alt="10,934 GitHub contributions in the last year; 18 public external merged pull requests (December 13, 2026); 10,934 contributions and 6 selected research works (December 9, 2026)." />
+  <img src="./assets/proof-animated.svg" width="100%" alt="10,934 GitHub contributions in the last year and 6 selected research works (December 9, 2026); 18 public external merged pull requests (December 13, 2026)." />
 </p>
 
 <sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Contributions and selected research: December 9, 2026 snapshot. Public upstream merges: December 13, 2026 snapshot.</sub>
