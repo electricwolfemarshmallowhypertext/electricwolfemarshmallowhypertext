@@ -1,4 +1,4 @@
-# Tionne Smith
+### Tionne Smith
 
 <p align="left">
   <img src="./assets/signal-matched.svg" width="100%" alt="Creative technologist. Multidisciplinary nerd." />
@@ -34,7 +34,7 @@
 
 <br />
 
-## Proof of work
+### Proof of work
 
 <p align="left">
   <img src="./assets/proof-animated.svg" width="100%" alt="10,934 GitHub contributions in the last year and 6 selected research works (December 9, 2026); 18 public external merged pull requests (December 13, 2026)." />
@@ -44,7 +44,7 @@
 
 <br />
 
-## Things I'm working on
+### Things I'm working on
 
 <p align="left">
   <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01.svg" width="260" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>
@@ -60,7 +60,7 @@
 
 <br />
 
-## Open source
+### Open source
 
 <p align="left">
   <img src="./assets/upstream-1.svg" align="left" width="60%" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety." />
@@ -94,7 +94,7 @@
 
 <br />
 
-## Research
+### Research
 
 I publish applied research on stateful AI, persistent identity, AI governance, human–AI interaction, and continuity architectures.
 
@@ -111,7 +111,7 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 
 <br />
 
-## Also in the workflow...
+### Also in the workflow...
 
 <p align="left">
   <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1.svg" width="260" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>
