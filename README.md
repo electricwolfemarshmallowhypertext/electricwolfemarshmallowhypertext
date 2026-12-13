@@ -42,7 +42,7 @@ governance, and full-stack product development.
 **What I bring to the atmosphere**
 
 <p align="center">
-  <img src="./assets/atmosphere.svg" width="100%" alt="Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
+  <img src="./assets/atmosphere.svg" width="480" alt="Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
 </p>
 
 <br />
@@ -50,17 +50,17 @@ governance, and full-stack product development.
 ## Things I'm working on
 
 <p align="center">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01.svg" width="100%" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01.svg" width="480" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>
 </p>
 
 [Research paper ›](https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision)
 
 <p align="center">
-  <a href="https://coexi.ai/"><img src="./assets/project-02.svg" width="100%" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>
+  <a href="https://coexi.ai/"><img src="./assets/project-02.svg" width="480" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03.svg" width="100%" alt="AgentMD Runtime — A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03.svg" width="480" alt="AgentMD Runtime — A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable." /></a>
 </p>
 
 <br />
@@ -74,7 +74,7 @@ governance, and full-stack product development.
 ## Open source
 
 <p align="center">
-  <img src="./assets/upstream-1.svg" width="100%" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety." />
+  <img src="./assets/upstream-1.svg" width="480" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety." />
 </p>
 <p>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84"><img src="./assets/pr-1-84.svg" width="96" alt="#84" /></a>
@@ -85,7 +85,7 @@ governance, and full-stack product development.
 </p>
 
 <p align="center">
-  <img src="./assets/upstream-2.svg" width="100%" alt="Microsoft Agent Governance Toolkit — Agent governance, audit integrity, runtime reliability &amp; compliance. Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety." />
+  <img src="./assets/upstream-2.svg" width="480" alt="Microsoft Agent Governance Toolkit — Agent governance, audit integrity, runtime reliability &amp; compliance. Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety." />
 </p>
 <p>
   <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4096"><img src="./assets/pr-2-4096.svg" width="96" alt="#4096" /></a>
@@ -100,7 +100,7 @@ governance, and full-stack product development.
 </p>
 
 <p align="center">
-  <img src="./assets/upstream-3.svg" width="100%" alt="Nanocoder — Provider configuration &amp; reliability. Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection." />
+  <img src="./assets/upstream-3.svg" width="480" alt="Nanocoder — Provider configuration &amp; reliability. Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection." />
 </p>
 <p>
   <a href="https://github.com/Nano-Collective/nanocoder/pull/477"><img src="./assets/pr-3-477.svg" width="156" alt="Merged PR #477" /></a>
@@ -128,15 +128,15 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 ## Also in the workflow...
 
 <p align="center">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1.svg" width="100%" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1.svg" width="480" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2.svg" width="100%" alt="Terminal Fart — When your terminal fails, it rips one." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2.svg" width="480" alt="Terminal Fart — When your terminal fails, it rips one." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3.svg" width="100%" alt="Parp — Adaptive memory retrieval that evolves with the structure of its memory pool." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3.svg" width="480" alt="Parp — Adaptive memory retrieval that evolves with the structure of its memory pool." /></a>
 </p>
 
 <br />
