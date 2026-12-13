@@ -101,7 +101,7 @@
 </p>
 
 <p align="left">
-  <img src="./assets/upstream-3.svg" width="480" alt="Nanocoder — Provider configuration &amp; reliability. Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection." />
+  <a href="https://github.com/Nano-Collective/nanocoder"><img src="./assets/upstream-3.svg" width="480" alt="Nanocoder — Provider configuration &amp; reliability. Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection." /></a>
 </p>
 <p>
   <a href="https://github.com/Nano-Collective/nanocoder/pull/477"><img src="./assets/pr-3-477.svg" width="156" alt="Merged PR #477" /></a>
