@@ -4,8 +4,6 @@
   <img src="./assets/signal-matched.svg" width="100%" alt="Creative technologist. Multidisciplinary nerd." />
 </p>
 
-### Creative Technologist 👽 Multidisciplinary Nerd
-
 <p align="left">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/intro-light.svg" /><img src="./assets/intro-light.svg" width="600" alt="My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development." /></picture>
 </p>
@@ -18,7 +16,7 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/atmosphere-column-light.svg" />
     <img align="right" src="./assets/atmosphere-column-light.svg" width="55%" alt="What I bring to the atmosphere — Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
   </picture>
-  <strong>Places to go...</strong>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-heading-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-heading-light.svg" /><img src="./assets/nav-heading-light.svg" width="37%" alt="Places to go..." /></picture>
   <br />
   <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/nav-professional.svg" width="37%" alt="Professional" /></a>
   <br />
@@ -49,17 +47,9 @@
 ## Things I'm working on
 
 <p align="left">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01.svg" width="480" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>
-</p>
-
-[Research paper ›](https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision)
-
-<p align="left">
-  <a href="https://coexi.ai/"><img src="./assets/project-02.svg" width="480" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03.svg" width="480" alt="AgentMD Runtime — A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01.svg" width="260" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>
+  <a href="https://coexi.ai/"><img src="./assets/project-02.svg" width="260" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03.svg" width="260" alt="AgentMD Runtime — A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable." /></a>
 </p>
 
 <br />
@@ -73,36 +63,33 @@
 ## Open source
 
 <p align="left">
-  <img src="./assets/upstream-1.svg" width="480" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety." />
-</p>
-<p>
-  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84"><img src="./assets/pr-1-84.svg" width="96" alt="#84" /></a>
-  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97"><img src="./assets/pr-1-97.svg" width="96" alt="#97" /></a>
-  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/102"><img src="./assets/pr-1-102.svg" width="96" alt="#102" /></a>
-  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/103"><img src="./assets/pr-1-103.svg" width="96" alt="#103" /></a>
-  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/104"><img src="./assets/pr-1-104.svg" width="96" alt="#104" /></a>
-</p>
-
-<p align="left">
-  <img src="./assets/upstream-2.svg" width="480" alt="Microsoft Agent Governance Toolkit — Agent governance, audit integrity, runtime reliability &amp; compliance. Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety." />
-</p>
-<p>
-  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4096"><img src="./assets/pr-2-4096.svg" width="96" alt="#4096" /></a>
-  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4135"><img src="./assets/pr-2-4135.svg" width="96" alt="#4135" /></a>
-  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4138"><img src="./assets/pr-2-4138.svg" width="96" alt="#4138" /></a>
-  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4140"><img src="./assets/pr-2-4140.svg" width="96" alt="#4140" /></a>
-  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4147"><img src="./assets/pr-2-4147.svg" width="96" alt="#4147" /></a>
-  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4148"><img src="./assets/pr-2-4148.svg" width="96" alt="#4148" /></a>
-  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/3719"><img src="./assets/pr-2-3719.svg" width="96" alt="#3719" /></a>
-  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/3645"><img src="./assets/pr-2-3645.svg" width="96" alt="#3645" /></a>
-  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/969"><img src="./assets/pr-2-969.svg" width="96" alt="#969" /></a>
+  <img src="./assets/upstream-1.svg" align="left" width="60%" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety." />
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84"><img src="./assets/pr-1-84.svg" width="11%" alt="#84" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97"><img src="./assets/pr-1-97.svg" width="11%" alt="#97" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/102"><img src="./assets/pr-1-102.svg" width="11%" alt="#102" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/103"><img src="./assets/pr-1-103.svg" width="11%" alt="#103" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/104"><img src="./assets/pr-1-104.svg" width="11%" alt="#104" /></a>
+  <br clear="both" />
 </p>
 
 <p align="left">
-  <a href="https://github.com/Nano-Collective/nanocoder"><img src="./assets/upstream-3.svg" width="480" alt="Nanocoder — Provider configuration &amp; reliability. Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection." /></a>
+  <img src="./assets/upstream-2.svg" align="left" width="60%" alt="Microsoft Agent Governance Toolkit — Agent governance, audit integrity, runtime reliability &amp; compliance. Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety." />
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4096"><img src="./assets/pr-2-4096.svg" width="11%" alt="#4096" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4135"><img src="./assets/pr-2-4135.svg" width="11%" alt="#4135" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4138"><img src="./assets/pr-2-4138.svg" width="11%" alt="#4138" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4140"><img src="./assets/pr-2-4140.svg" width="11%" alt="#4140" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4147"><img src="./assets/pr-2-4147.svg" width="11%" alt="#4147" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4148"><img src="./assets/pr-2-4148.svg" width="11%" alt="#4148" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/3719"><img src="./assets/pr-2-3719.svg" width="11%" alt="#3719" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/3645"><img src="./assets/pr-2-3645.svg" width="11%" alt="#3645" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/969"><img src="./assets/pr-2-969.svg" width="11%" alt="#969" /></a>
+  <br clear="both" />
 </p>
-<p>
-  <a href="https://github.com/Nano-Collective/nanocoder/pull/477"><img src="./assets/pr-3-477.svg" width="156" alt="Merged PR #477" /></a>
+
+<p align="left">
+  <a href="https://github.com/Nano-Collective/nanocoder"><img src="./assets/upstream-3.svg" align="left" width="60%" alt="Nanocoder — Provider configuration &amp; reliability. Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection." /></a>
+  <a href="https://github.com/Nano-Collective/nanocoder/pull/477"><img src="./assets/pr-3-477.svg" width="18%" alt="Merged PR #477" /></a>
+  <br clear="both" />
 </p>
 
 <br />
@@ -127,15 +114,9 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 ## Also in the workflow...
 
 <p align="left">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1.svg" width="480" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2.svg" width="480" alt="Terminal Fart — When your terminal fails, it rips one." /></a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3.svg" width="480" alt="Parp — Adaptive memory retrieval that evolves with the structure of its memory pool." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1.svg" width="260" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2.svg" width="260" alt="Terminal Fart — When your terminal fails, it rips one." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3.svg" width="260" alt="Parp — Adaptive memory retrieval that evolves with the structure of its memory pool." /></a>
 </p>
 
 <br />
