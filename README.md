@@ -12,34 +12,27 @@
 
 <br />
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="42%" align="left">Places to go...</th>
-      <th width="58%" align="left">What I bring to the atmosphere</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top" align="left">
-        <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/nav-professional.svg" width="100%" alt="Professional" /></a>
-        <br />
-        <a href="https://nerdsavage.com/"><img src="./assets/nav-design.svg" width="100%" alt="Design" /></a>
-        <br />
-        <a href="https://linkedin.com/in/saytionne"><img src="./assets/nav-linkedin.svg" width="100%" alt="LinkedIn" /></a>
-        <br />
-        <a href="https://coexi.ai/"><img src="./assets/nav-coexi.svg" width="100%" alt="Coexi" /></a>
-        <br />
-        <a href="https://www.researchgate.net/profile/Tionne-Smith"><img src="./assets/nav-researchgate.svg" width="100%" alt="ResearchGate" /></a>
-        <br />
-        <a href="https://orcid.org/0009-0008-8627-6150"><img src="./assets/nav-orcid.svg" width="100%" alt="ORCID" /></a>
-      </td>
-      <td valign="top" align="left">
-        <img src="./assets/atmosphere.svg" width="100%" alt="Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
-      </td>
-    </tr>
-  </tbody>
-</table>
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/atmosphere-column-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/atmosphere-column-light.svg" />
+    <img align="right" src="./assets/atmosphere-column-light.svg" width="55%" alt="What I bring to the atmosphere — Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
+  </picture>
+  <strong>Places to go...</strong>
+  <br />
+  <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/nav-professional.svg" width="37%" alt="Professional" /></a>
+  <br />
+  <a href="https://nerdsavage.com/"><img src="./assets/nav-design.svg" width="37%" alt="Design" /></a>
+  <br />
+  <a href="https://linkedin.com/in/saytionne"><img src="./assets/nav-linkedin.svg" width="37%" alt="LinkedIn" /></a>
+  <br />
+  <a href="https://coexi.ai/"><img src="./assets/nav-coexi.svg" width="37%" alt="Coexi" /></a>
+  <br />
+  <a href="https://www.researchgate.net/profile/Tionne-Smith"><img src="./assets/nav-researchgate.svg" width="37%" alt="ResearchGate" /></a>
+  <br />
+  <a href="https://orcid.org/0009-0008-8627-6150"><img src="./assets/nav-orcid.svg" width="37%" alt="ORCID" /></a>
+  <br clear="both" />
+</p>
 
 <br />
 
