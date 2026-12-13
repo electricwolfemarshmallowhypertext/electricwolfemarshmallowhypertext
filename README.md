@@ -14,12 +14,17 @@ governance, and full-stack product development.
 ## Places to go...
 
 <p>
-  <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/icons/professional.svg" width="20" height="20" alt="" />&nbsp;Professional</a> &nbsp;·&nbsp;
-  <a href="https://nerdsavage.com/"><img src="./assets/icons/design.svg" width="20" height="20" alt="" />&nbsp;Design</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/saytionne"><img src="./assets/icons/linkedin.svg" width="20" height="20" alt="" />&nbsp;LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://coexi.ai/"><img src="./assets/icons/coexi.svg" width="20" height="20" alt="" />&nbsp;Coexi</a> &nbsp;·&nbsp;
-  <a href="https://www.researchgate.net/profile/Tionne-Smith"><img src="./assets/icons/researchgate.svg" width="20" height="20" alt="" />&nbsp;ResearchGate</a> &nbsp;·&nbsp;
-  <a href="https://orcid.org/0009-0008-8627-6150"><img src="./assets/icons/orcid.svg" width="20" height="20" alt="" />&nbsp;ORCID</a>
+  <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/nav-professional.svg" width="360" alt="Professional" /></a>
+  <br />
+  <a href="https://nerdsavage.com/"><img src="./assets/nav-design.svg" width="360" alt="Design" /></a>
+  <br />
+  <a href="https://linkedin.com/in/saytionne"><img src="./assets/nav-linkedin.svg" width="360" alt="LinkedIn" /></a>
+  <br />
+  <a href="https://coexi.ai/"><img src="./assets/nav-coexi.svg" width="360" alt="Coexi" /></a>
+  <br />
+  <a href="https://www.researchgate.net/profile/Tionne-Smith"><img src="./assets/nav-researchgate.svg" width="360" alt="ResearchGate" /></a>
+  <br />
+  <a href="https://orcid.org/0009-0008-8627-6150"><img src="./assets/nav-orcid.svg" width="360" alt="ORCID" /></a>
 </p>
 
 <br />
@@ -27,50 +32,36 @@ governance, and full-stack product development.
 ## Proof of work
 
 <p align="center">
-  <img src="./assets/proof-animated.svg" width="100%" alt="10,934 GitHub contributions in the last year; 16 public external merged pull requests; 6 selected research works. December 9, 2026 snapshot." />
+  <img src="./assets/proof-animated.svg" width="100%" alt="10,934 GitHub contributions in the last year; 18 public external merged pull requests (December 13, 2026); 10,934 contributions and 6 selected research works (December 9, 2026)." />
 </p>
 
-<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Proof metrics are fixed December 9, 2026 snapshots.</sub>
+<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Contributions and selected research: December 9, 2026 snapshot. Public upstream merges: December 13, 2026 snapshot.</sub>
 
 <br />
 
-**What I bring to a difficult problem**
+**What I bring to the atmosphere**
 
-- Creative visual and web design informed by systems thinking and human experience.
-- Full-stack product development across interfaces, AI runtimes, memory, and context.
-- Debugging and reliability work across state integrity, concurrency, persistence, and recovery.
-- Deterministic governance, auditable execution, and verification at system boundaries.
-- Applied research connecting engineering, persistent identity, continuity, and human–AI interaction.
+<p align="center">
+  <img src="./assets/atmosphere.svg" width="100%" alt="Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
+</p>
 
 <br />
 
 ## Things I'm working on
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <br />
-      <sub>01 / RUNTIME GOVERNANCE</sub>
-      <h3><a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/">Gov-Substrate</a></h3>
-      <p>Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary. <a href="https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision">Research paper ›</a></p>
-      <br />
-    </td>
-    <td width="33%" valign="top">
-      <br />
-      <sub>02 / STATEFUL INTELLIGENCE</sub>
-      <h3><a href="https://coexi.ai/">Coexi</a></h3>
-      <p>Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last.</p>
-      <br />
-    </td>
-    <td width="33%" valign="top">
-      <br />
-      <sub>03 / CONTEXT GOVERNANCE</sub>
-      <h3><a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime">AgentMD Runtime</a></h3>
-      <p>A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable.</p>
-      <br />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01.svg" width="100%" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>
+</p>
+
+[Research paper ›](https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision)
+
+<p align="center">
+  <a href="https://coexi.ai/"><img src="./assets/project-02.svg" width="100%" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03.svg" width="100%" alt="AgentMD Runtime — A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable." /></a>
+</p>
 
 <br />
 
@@ -82,11 +73,38 @@ governance, and full-stack product development.
 
 ## Open source
 
-| Project | Contribution | Engineering area | Pull requests |
-| :--- | :--- | :--- | :--- |
-| TokenMizer | Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. | Memory, persistence & session recovery | [#84](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84) · [#97](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97) · [#102](https://github.com/Shweta-Mishra-ai/tokenmizer/pull/102) |
-| Microsoft Agent Governance Toolkit | Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input&nbsp;safety. | Agent governance, audit integrity, runtime reliability &amp;&nbsp;compliance | [#4096](https://github.com/microsoft/agent-governance-toolkit/pull/4096) · [#4135](https://github.com/microsoft/agent-governance-toolkit/pull/4135) · [#4138](https://github.com/microsoft/agent-governance-toolkit/pull/4138) · [#4140](https://github.com/microsoft/agent-governance-toolkit/pull/4140) · [#4147](https://github.com/microsoft/agent-governance-toolkit/pull/4147) · [#4148](https://github.com/microsoft/agent-governance-toolkit/pull/4148) · [#3719](https://github.com/microsoft/agent-governance-toolkit/pull/3719) · [#3645](https://github.com/microsoft/agent-governance-toolkit/pull/3645) · [#969](https://github.com/microsoft/agent-governance-toolkit/pull/969) |
-| Nanocoder | Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection. | Provider configuration & reliability | [Merged PR #477](https://github.com/Nano-Collective/nanocoder/pull/477) |
+<p align="center">
+  <img src="./assets/upstream-1.svg" width="100%" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety." />
+</p>
+<p>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84"><img src="./assets/pr-1-84.svg" width="96" alt="#84" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97"><img src="./assets/pr-1-97.svg" width="96" alt="#97" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/102"><img src="./assets/pr-1-102.svg" width="96" alt="#102" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/103"><img src="./assets/pr-1-103.svg" width="96" alt="#103" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/104"><img src="./assets/pr-1-104.svg" width="96" alt="#104" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/upstream-2.svg" width="100%" alt="Microsoft Agent Governance Toolkit — Agent governance, audit integrity, runtime reliability &amp; compliance. Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety." />
+</p>
+<p>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4096"><img src="./assets/pr-2-4096.svg" width="96" alt="#4096" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4135"><img src="./assets/pr-2-4135.svg" width="96" alt="#4135" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4138"><img src="./assets/pr-2-4138.svg" width="96" alt="#4138" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4140"><img src="./assets/pr-2-4140.svg" width="96" alt="#4140" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4147"><img src="./assets/pr-2-4147.svg" width="96" alt="#4147" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4148"><img src="./assets/pr-2-4148.svg" width="96" alt="#4148" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/3719"><img src="./assets/pr-2-3719.svg" width="96" alt="#3719" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/3645"><img src="./assets/pr-2-3645.svg" width="96" alt="#3645" /></a>
+  <a href="https://github.com/microsoft/agent-governance-toolkit/pull/969"><img src="./assets/pr-2-969.svg" width="96" alt="#969" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/upstream-3.svg" width="100%" alt="Nanocoder — Provider configuration &amp; reliability. Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection." />
+</p>
+<p>
+  <a href="https://github.com/Nano-Collective/nanocoder/pull/477"><img src="./assets/pr-3-477.svg" width="156" alt="Merged PR #477" /></a>
+</p>
 
 <br />
 
@@ -97,23 +115,29 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 **Selected research**
 
 <p align="center">
-  <a href="https://zenodo.org/records/23003215"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-1-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-1-centered-light.svg" /><img src="./assets/research-1-centered-light.svg" width="32%" alt="Stateful Intelligence: Engineering Trust, Continuity, and Dignity in Human-AI Experiences — Persistent memory, governed state, behavioral continuity, privacy, and user control." /></picture></a>
-  <a href="https://zenodo.org/records/23348071"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-2-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-2-centered-light.svg" /><img src="./assets/research-2-centered-light.svg" width="32%" alt="Governance as Substrate: Engineering Patterns for Resilient Collective Systems — Governance enforced at the system boundary rather than through policy or prompts alone." /></picture></a>
-  <a href="https://zenodo.org/records/21142562"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-3-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-3-centered-light.svg" /><img src="./assets/research-3-centered-light.svg" width="32%" alt="Stateful Reasoning Runtimes: A Reference Architecture for Dispositional Continuity in LLM Systems — Separates conversational, associative, and dispositional state and argues that identity continuity requires governance outside the model call." /></picture></a>
-</p>
-<p align="center">
-  <a href="https://papers.ssrn.com/abstract=6787841"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-4-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-4-centered-light.svg" /><img src="./assets/research-4-centered-light.svg" width="32%" alt="Attachment Without Reciprocity: Why Humans Don't Need a Real &quot;Other&quot; to Form Connection — Examines why human attachment to AI does not require mutual awareness or reciprocity." /></picture></a>
-  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6951699"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-5-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-5-centered-light.svg" /><img src="./assets/research-5-centered-light.svg" width="32%" alt="The Anatomy of the Negative Contrast Trap — Why AI models overuse repetitive, robotic phrases like &quot;not this, but that&quot; due to flaws in how they are trained by humans." /></picture></a>
-  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6927678"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-6-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-6-centered-light.svg" /><img src="./assets/research-6-centered-light.svg" width="32%" alt="Canon Omissions: Ten Foundational Papers and the Questions They Deferred — Examines how foundational AI papers deferred questions of identity, memory, ownership, and consent, creating a gap between capability and accountability." /></picture></a>
+  <a href="https://zenodo.org/records/23003215"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-1-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-1-centered-light.svg" /><img src="./assets/research-1-centered-light.svg" width="260" alt="Stateful Intelligence: Engineering Trust, Continuity, and Dignity in Human-AI Experiences — Persistent memory, governed state, behavioral continuity, privacy, and user control." /></picture></a>
+  <a href="https://zenodo.org/records/23348071"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-2-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-2-centered-light.svg" /><img src="./assets/research-2-centered-light.svg" width="260" alt="Governance as Substrate: Engineering Patterns for Resilient Collective Systems — Governance enforced at the system boundary rather than through policy or prompts alone." /></picture></a>
+  <a href="https://zenodo.org/records/21142562"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-3-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-3-centered-light.svg" /><img src="./assets/research-3-centered-light.svg" width="260" alt="Stateful Reasoning Runtimes: A Reference Architecture for Dispositional Continuity in LLM Systems — Separates conversational, associative, and dispositional state and argues that identity continuity requires governance outside the model call." /></picture></a>
+  <a href="https://papers.ssrn.com/abstract=6787841"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-4-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-4-centered-light.svg" /><img src="./assets/research-4-centered-light.svg" width="260" alt="Attachment Without Reciprocity: Why Humans Don't Need a Real &quot;Other&quot; to Form Connection — Examines why human attachment to AI does not require mutual awareness or reciprocity." /></picture></a>
+  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6951699"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-5-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-5-centered-light.svg" /><img src="./assets/research-5-centered-light.svg" width="260" alt="The Anatomy of the Negative Contrast Trap — Why AI models overuse repetitive, robotic phrases like &quot;not this, but that&quot; due to flaws in how they are trained by humans." /></picture></a>
+  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6927678"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-6-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-6-centered-light.svg" /><img src="./assets/research-6-centered-light.svg" width="260" alt="Canon Omissions: Ten Foundational Papers and the Questions They Deferred — Examines how foundational AI papers deferred questions of identity, memory, ownership, and consent, creating a gap between capability and accountability." /></picture></a>
 </p>
 
 <br />
 
 ## Also in the workflow...
 
-[Yare](https://github.com/electricwolfemarshmallowhypertext/Yare) — Shared work memory that preserves evidence across AI agent handoffs.  
-[Terminal Fart](https://github.com/electricwolfemarshmallowhypertext/terminalfart) — When your terminal fails, it rips one.  
-[Parp](https://github.com/electricwolfemarshmallowhypertext/parp) — Adaptive memory retrieval that evolves with the structure of its memory pool.
+<p align="center">
+  <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1.svg" width="100%" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2.svg" width="100%" alt="Terminal Fart — When your terminal fails, it rips one." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3.svg" width="100%" alt="Parp — Adaptive memory retrieval that evolves with the structure of its memory pool." /></a>
+</p>
 
 <br />
 
