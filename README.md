@@ -12,21 +12,34 @@
 
 <br />
 
-## Places to go...
-
-<p>
-  <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/nav-professional.svg" width="360" alt="Professional" /></a>
-  <br />
-  <a href="https://nerdsavage.com/"><img src="./assets/nav-design.svg" width="360" alt="Design" /></a>
-  <br />
-  <a href="https://linkedin.com/in/saytionne"><img src="./assets/nav-linkedin.svg" width="360" alt="LinkedIn" /></a>
-  <br />
-  <a href="https://coexi.ai/"><img src="./assets/nav-coexi.svg" width="360" alt="Coexi" /></a>
-  <br />
-  <a href="https://www.researchgate.net/profile/Tionne-Smith"><img src="./assets/nav-researchgate.svg" width="360" alt="ResearchGate" /></a>
-  <br />
-  <a href="https://orcid.org/0009-0008-8627-6150"><img src="./assets/nav-orcid.svg" width="360" alt="ORCID" /></a>
-</p>
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="42%" align="left">Places to go...</th>
+      <th width="58%" align="left">What I bring to the atmosphere</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top" align="left">
+        <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/nav-professional.svg" width="100%" alt="Professional" /></a>
+        <br />
+        <a href="https://nerdsavage.com/"><img src="./assets/nav-design.svg" width="100%" alt="Design" /></a>
+        <br />
+        <a href="https://linkedin.com/in/saytionne"><img src="./assets/nav-linkedin.svg" width="100%" alt="LinkedIn" /></a>
+        <br />
+        <a href="https://coexi.ai/"><img src="./assets/nav-coexi.svg" width="100%" alt="Coexi" /></a>
+        <br />
+        <a href="https://www.researchgate.net/profile/Tionne-Smith"><img src="./assets/nav-researchgate.svg" width="100%" alt="ResearchGate" /></a>
+        <br />
+        <a href="https://orcid.org/0009-0008-8627-6150"><img src="./assets/nav-orcid.svg" width="100%" alt="ORCID" /></a>
+      </td>
+      <td valign="top" align="left">
+        <img src="./assets/atmosphere.svg" width="100%" alt="Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <br />
 
@@ -37,14 +50,6 @@
 </p>
 
 <sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Contributions and selected research: December 9, 2026 snapshot. Public upstream merges: December 13, 2026 snapshot.</sub>
-
-<br />
-
-**What I bring to the atmosphere**
-
-<p align="left">
-  <img src="./assets/atmosphere.svg" width="480" alt="Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
-</p>
 
 <br />
 
