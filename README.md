@@ -1,12 +1,13 @@
 # Tionne Smith
 
-**Creative Technologist 👽 Multidisciplinary Nerd**
-
-My work spans digital experiences: creative visual/web design, AI systems, memory, context,  
-governance, and full-stack product development.
-
-<p align="center">
+<p align="left">
   <img src="./assets/signal-matched.svg" width="100%" alt="Creative technologist. Multidisciplinary nerd." />
+</p>
+
+### Creative Technologist 👽 Multidisciplinary Nerd
+
+<p align="left">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/intro-light.svg" /><img src="./assets/intro-light.svg" width="600" alt="My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development." /></picture>
 </p>
 
 <br />
@@ -31,7 +32,7 @@ governance, and full-stack product development.
 
 ## Proof of work
 
-<p align="center">
+<p align="left">
   <img src="./assets/proof-animated.svg" width="100%" alt="10,934 GitHub contributions in the last year and 6 selected research works (December 9, 2026); 18 public external merged pull requests (December 13, 2026)." />
 </p>
 
@@ -41,7 +42,7 @@ governance, and full-stack product development.
 
 **What I bring to the atmosphere**
 
-<p align="center">
+<p align="left">
   <img src="./assets/atmosphere.svg" width="480" alt="Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
 </p>
 
@@ -49,23 +50,23 @@ governance, and full-stack product development.
 
 ## Things I'm working on
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01.svg" width="480" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>
 </p>
 
 [Research paper ›](https://www.researchgate.net/publication/403770865_Governance_as_Substrate_Engineering_Patterns_for_Resilient_Collective_Systems_V2_-_September_2026_Revision)
 
-<p align="center">
+<p align="left">
   <a href="https://coexi.ai/"><img src="./assets/project-02.svg" width="480" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03.svg" width="480" alt="AgentMD Runtime — A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable." /></a>
 </p>
 
 <br />
 
-<p align="center">
+<p align="left">
   <img src="./assets/architecture.svg" width="100%" alt="Animated systems architecture signal flow." />
 </p>
 
@@ -73,7 +74,7 @@ governance, and full-stack product development.
 
 ## Open source
 
-<p align="center">
+<p align="left">
   <img src="./assets/upstream-1.svg" width="480" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety." />
 </p>
 <p>
@@ -84,7 +85,7 @@ governance, and full-stack product development.
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/104"><img src="./assets/pr-1-104.svg" width="96" alt="#104" /></a>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="./assets/upstream-2.svg" width="480" alt="Microsoft Agent Governance Toolkit — Agent governance, audit integrity, runtime reliability &amp; compliance. Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety." />
 </p>
 <p>
@@ -99,7 +100,7 @@ governance, and full-stack product development.
   <a href="https://github.com/microsoft/agent-governance-toolkit/pull/969"><img src="./assets/pr-2-969.svg" width="96" alt="#969" /></a>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="./assets/upstream-3.svg" width="480" alt="Nanocoder — Provider configuration &amp; reliability. Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection." />
 </p>
 <p>
@@ -114,7 +115,7 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 
 **Selected research**
 
-<p align="center">
+<p align="left">
   <a href="https://zenodo.org/records/23003215"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-1-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-1-centered-light.svg" /><img src="./assets/research-1-centered-light.svg" width="260" alt="Stateful Intelligence: Engineering Trust, Continuity, and Dignity in Human-AI Experiences — Persistent memory, governed state, behavioral continuity, privacy, and user control." /></picture></a>
   <a href="https://zenodo.org/records/23348071"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-2-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-2-centered-light.svg" /><img src="./assets/research-2-centered-light.svg" width="260" alt="Governance as Substrate: Engineering Patterns for Resilient Collective Systems — Governance enforced at the system boundary rather than through policy or prompts alone." /></picture></a>
   <a href="https://zenodo.org/records/21142562"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-3-centered-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-3-centered-light.svg" /><img src="./assets/research-3-centered-light.svg" width="260" alt="Stateful Reasoning Runtimes: A Reference Architecture for Dispositional Continuity in LLM Systems — Separates conversational, associative, and dispositional state and argues that identity continuity requires governance outside the model call." /></picture></a>
@@ -127,15 +128,15 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 
 ## Also in the workflow...
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1.svg" width="480" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2.svg" width="480" alt="Terminal Fart — When your terminal fails, it rips one." /></a>
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3.svg" width="480" alt="Parp — Adaptive memory retrieval that evolves with the structure of its memory pool." /></a>
 </p>
 
@@ -143,7 +144,7 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 
 ## Stack
 
-<p align="center">
+<p align="left">
   <img src="./assets/stack-animated.svg" width="100%" alt="Technical repertoire: Creative &amp; Design — Figma, Adobe CC, Webflow, WordPress; Development — Python, TypeScript, JavaScript, HTML, CSS; AI &amp; Intelligence — OpenAI, Anthropic, MCP, ChromaDB; Infrastructure — FastAPI, Docker, PostgreSQL, Redis, GitHub Actions; GitHub contribution activity for the last 12 months." />
 </p>
 
