@@ -13,12 +13,14 @@ governance, and full-stack product development.
 
 ## Places to go...
 
-[Personal](https://electricwolfemarshmallowhypertext.xyz/) ·
-[Coexi](https://coexi.ai/) ·
-[Design](https://nerdsavage.com/) ·
-[LinkedIn](https://linkedin.com/in/saytionne) ·
-[ResearchGate](https://www.researchgate.net/profile/Tionne-Smith) ·
-[ORCID](https://orcid.org/0009-0008-8627-6150) ·
+<p>
+  <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/icons/professional.svg" width="20" height="20" alt="" />&nbsp;Professional</a> &nbsp;·&nbsp;
+  <a href="https://nerdsavage.com/"><img src="./assets/icons/design.svg" width="20" height="20" alt="" />&nbsp;Design</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/saytionne"><img src="./assets/icons/linkedin.svg" width="20" height="20" alt="" />&nbsp;LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://coexi.ai/"><img src="./assets/icons/coexi.svg" width="20" height="20" alt="" />&nbsp;Coexi</a> &nbsp;·&nbsp;
+  <a href="https://www.researchgate.net/profile/Tionne-Smith"><img src="./assets/icons/researchgate.svg" width="20" height="20" alt="" />&nbsp;ResearchGate</a> &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0008-8627-6150"><img src="./assets/icons/orcid.svg" width="20" height="20" alt="" />&nbsp;ORCID</a>
+</p>
 
 <br />
 
