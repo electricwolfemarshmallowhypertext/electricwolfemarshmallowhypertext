@@ -12,23 +12,23 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/atmosphere-column-balanced-dark-dragon.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/atmosphere-column-balanced-light-dragon.svg" />
-    <img align="right" src="./assets/atmosphere-column-balanced-light-dragon.svg" width="55%" alt="What I bring to the atmosphere — Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/atmosphere-column-balanced-dark-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/atmosphere-column-balanced-light-green.svg" />
+    <img align="right" src="./assets/atmosphere-column-balanced-light-green.svg" width="60.5%" alt="What I bring to the atmosphere — Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
   </picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-heading-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-heading-light.svg" /><img src="./assets/nav-heading-light.svg" width="37%" alt="Places to go..." /></picture>
   <br />
-  <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/nav-professional-gap20-dragon.svg" width="37%" alt="Professional" /></a>
+  <a href="https://electricwolfemarshmallowhypertext.xyz/"><img src="./assets/nav-professional-gap20-green.svg" width="37%" alt="Professional" /></a>
   <br />
-  <a href="https://nerdsavage.com/"><img src="./assets/nav-design-gap20-dragon.svg" width="37%" alt="Design" /></a>
+  <a href="https://nerdsavage.com/"><img src="./assets/nav-design-gap20-green.svg" width="37%" alt="Design" /></a>
   <br />
-  <a href="https://linkedin.com/in/saytionne"><img src="./assets/nav-linkedin-gap20-dragon.svg" width="37%" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/saytionne"><img src="./assets/nav-linkedin-gap20-green.svg" width="37%" alt="LinkedIn" /></a>
   <br />
-  <a href="https://coexi.ai/"><img src="./assets/nav-coexi-gap20-dragon.svg" width="37%" alt="Coexi" /></a>
+  <a href="https://coexi.ai/"><img src="./assets/nav-coexi-gap20-green.svg" width="37%" alt="Coexi" /></a>
   <br />
-  <a href="https://www.researchgate.net/profile/Tionne-Smith"><img src="./assets/nav-researchgate-gap20-dragon.svg" width="37%" alt="ResearchGate" /></a>
+  <a href="https://www.researchgate.net/profile/Tionne-Smith"><img src="./assets/nav-researchgate-gap20-green.svg" width="37%" alt="ResearchGate" /></a>
   <br />
-  <a href="https://orcid.org/0009-0008-8627-6150"><img src="./assets/nav-orcid-gap20-dragon.svg" width="37%" alt="ORCID" /></a>
+  <a href="https://orcid.org/0009-0008-8627-6150"><img src="./assets/nav-orcid-gap20-green.svg" width="37%" alt="ORCID" /></a>
   <br clear="both" />
 </p>
 
@@ -113,7 +113,7 @@
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-also-in-the-workflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-also-in-the-workflow-light.svg" /><img src="./assets/heading-also-in-the-workflow-light.svg" width="226" alt="Also in the workflow..." /></picture>
 
 <p align="left"><a name="also-in-the-workflow" id="also-in-the-workflow"></a>
-  <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1-balanced-gap20-dragon.svg" width="280" alt="Yare — Shared AI work memory. One recorded handoff let a fresh agent resolve two failures and pass all six tests." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2-balanced-gap20-dragon.svg" width="280" alt="Terminal Fart — When your terminal fails, it rips one. Supports Bash, Zsh, and PowerShell. Install: npm install -g terminalfart." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3-balanced-gap20-dragon.svg" width="280" alt="Parp — Adaptive memory retrieval. Versioned retrieval policies; no generation calls during the retrieval path." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1-balanced-gap20-green.svg" width="280" alt="Yare — Shared AI work memory. One recorded handoff let a fresh agent resolve two failures and pass all six tests." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2-balanced-gap20-green.svg" width="280" alt="Terminal Fart — When your terminal fails, it rips one. Supports Bash, Zsh, and PowerShell. Install: npm install -g terminalfart." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3-balanced-gap20-green.svg" width="280" alt="Parp — Adaptive memory retrieval. Versioned retrieval policies; no generation calls during the retrieval path." /></a>
 </p>
 
 <br />
