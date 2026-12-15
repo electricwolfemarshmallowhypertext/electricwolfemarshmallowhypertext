@@ -5,7 +5,7 @@
 </p>
 
 <p align="left">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark-two-line-dragon.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/intro-light-two-line-dragon.svg" /><img src="./assets/intro-light-two-line-dragon.svg" width="720" alt="My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development. I design human experiences and engineer the intelligent systems behind them. Six years at Appspace maintaining enterprise web experiences, delivering production projects, and building internal tools that improve operational workflows." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark-two-line-experience.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/intro-light-two-line-experience.svg" /><img src="./assets/intro-light-two-line-experience.svg" width="720" alt="My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development. I design human experiences and engineer the intelligent systems behind them. Six years maintaining enterprise web experiences, delivering production projects, and building internal tools that improve operational workflows." /></picture>
 </p>
 
 <br />
@@ -49,7 +49,7 @@
 <a name="things-im-working-on" id="things-im-working-on"></a>Antiparty is my independent R&amp;D lab. I own the concept, architecture, implementation, and validation.
 
 <p align="left">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01-balanced-gap20-dragon.svg" width="280" alt="Gov-Substrate — Enforces agent permissions at the system boundary, outside the model. In Docker tests: 20 forbidden requests denied; 54 bypass probes blocked per run." /></a>&#8203;<a href="https://coexi.ai/"><img src="./assets/project-02-balanced-gap20-dragon.svg" width="280" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03-balanced-gap20-dragon.svg" width="280" alt="AgentMD Runtime — Compiles AI context and run evidence into validated, versioned state packets. Hashes make execution artifacts and receipts auditable." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01-balanced-gap20-decision.svg" width="280" alt="Gov-Substrate — Enforces agent permissions at the system boundary, outside the model. In Docker tests: 20 forbidden requests denied; 54 bypass probes blocked per run. Engineering decision: Isolated workers access files and networks only through governed capabilities." /></a>&#8203;<a href="https://coexi.ai/"><img src="./assets/project-02-balanced-gap20-aligned.svg" width="280" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03-balanced-gap20-decision.svg" width="280" alt="AgentMD Runtime — Compiles AI context and run evidence into validated, versioned state packets. Hashes make execution artifacts and receipts auditable. Engineering decision: Receipts verify artifact integrity and local outcomes, not the truth of imported claims." /></a>
 </p>
 
 <br />
@@ -57,8 +57,6 @@
 <p align="left">
   <img src="./assets/architecture-system-stack-dec15.svg" width="100%" alt="Animated system stack architecture." />
 </p>
-
-<p align="left"><img src="./assets/engineering-decisions-dragon.svg" width="100%" alt="Engineering decisions and trade-offs. GOV-SUBSTRATE: Authorization belongs outside the model. Isolated workers cannot access files or networks directly; they must use governed capabilities. AGENTMD: Hash and compile execution evidence for deterministic verification. Receipts establish artifact integrity and local outcomes, not the truth of imported claims. MICROSOFT: Remove the hidden 10,000-record export cap rather than raise it. The 10,001-record regression reproduced the Merkle root; larger exports, unchanged query limits." /></p>
 
 <br />
 
@@ -77,7 +75,7 @@
 </p>
 
 <p align="left">
-  <img src="./assets/upstream-2-compact-dragon.svg" align="left" width="60%" alt="Microsoft Agent Governance Toolkit — Agent governance, audit integrity, runtime reliability &amp; compliance. Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety." />
+  <img src="./assets/upstream-2-compact-decision.svg" align="left" width="60%" alt="Microsoft Agent Governance Toolkit — Agent governance, audit integrity, runtime reliability &amp; compliance. Made audit logs complete, consistent, and faster during concurrent writes and failures. Updated EU AI Act guidance, simplified session APIs, improved failure handling, and strengthened runtime verification and input safety. Engineering decision: Removed the hidden 10,000-record export cap rather than raising it. The 10,001-record regression reproduced the Merkle root with query limits unchanged." />
   <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4096"><img src="./assets/pr-2-4096-dragon.svg" width="11%" alt="#4096" /></a>
   <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4135"><img src="./assets/pr-2-4135-dragon.svg" width="11%" alt="#4135" /></a>
   <a href="https://github.com/microsoft/agent-governance-toolkit/pull/4138"><img src="./assets/pr-2-4138-dragon.svg" width="11%" alt="#4138" /></a>
