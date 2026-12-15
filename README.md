@@ -5,7 +5,7 @@
 </p>
 
 <p align="left">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/intro-light.svg" /><img src="./assets/intro-light.svg" width="600" alt="My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/intro-light.svg" /><img src="./assets/intro-light.svg" width="720" alt="My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development." /></picture>
 </p>
 
 <br />
@@ -37,10 +37,10 @@
 ### Proof of work
 
 <p align="left">
-  <img src="./assets/proof-animated.svg" width="100%" alt="10,934 GitHub contributions in the last year and 6 selected research works (December 9, 2026); 18 public external merged pull requests (December 13, 2026)." />
+  <img src="./assets/proof-animated.svg" width="100%" alt="10,934 GitHub contributions in the last year and 6 selected research works (December 9, 2026); 19 public external merged pull requests (December 15, 2026)." />
 </p>
 
-<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Contributions and selected research: December 9, 2026 snapshot. Public upstream merges: December 13, 2026 snapshot.</sub>
+<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Contributions and selected research: December 9, 2026 snapshot. Public upstream merges: December 15, 2026 snapshot.</sub>
 
 <br />
 
@@ -53,7 +53,7 @@
 <br />
 
 <p align="left">
-  <img src="./assets/architecture.svg" width="100%" alt="Animated systems architecture signal flow." />
+  <img src="./assets/architecture.svg" width="100%" alt="Animated system stack architecture." />
 </p>
 
 <br />
@@ -61,12 +61,14 @@
 ### Open source
 
 <p align="left">
-  <img src="./assets/upstream-1.svg" align="left" width="60%" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety." />
+  <img src="./assets/upstream-1.svg" align="left" width="60%" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety. Redacted tool-call secrets and corrected semantic retrieval evaluation." />
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84"><img src="./assets/pr-1-84.svg" width="11%" alt="#84" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/86"><img src="./assets/pr-1-86.svg" width="11%" alt="#86" /></a>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97"><img src="./assets/pr-1-97.svg" width="11%" alt="#97" /></a>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/102"><img src="./assets/pr-1-102.svg" width="11%" alt="#102" /></a>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/103"><img src="./assets/pr-1-103.svg" width="11%" alt="#103" /></a>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/104"><img src="./assets/pr-1-104.svg" width="11%" alt="#104" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/106"><img src="./assets/pr-1-106.svg" width="11%" alt="#106" /></a>
   <br clear="both" />
 </p>
 
@@ -86,7 +88,7 @@
 
 <p align="left">
   <a href="https://github.com/Nano-Collective/nanocoder"><img src="./assets/upstream-3.svg" align="left" width="60%" alt="Nanocoder — Provider configuration &amp; reliability. Fixed provider initialization failures caused by stale preferences after setup, while preserving explicit provider selection." /></a>
-  <a href="https://github.com/Nano-Collective/nanocoder/pull/477"><img src="./assets/pr-3-477.svg" width="18%" alt="Merged PR #477" /></a>
+  <a href="https://github.com/Nano-Collective/nanocoder/pull/477"><img src="./assets/pr-3-477.svg" width="11%" alt="Merged PR #477" /></a>
   <br clear="both" />
 </p>
 
