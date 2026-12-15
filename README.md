@@ -1,4 +1,4 @@
-### Tionne Smith
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-tionne-smith-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-tionne-smith-light.svg" /><img src="./assets/heading-tionne-smith-light.svg" width="138" alt="Tionne Smith" /></picture>
 
 <p align="left">
   <img src="./assets/signal-matched.svg" width="100%" alt="Creative technologist. Multidisciplinary nerd." />
@@ -12,9 +12,9 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/atmosphere-column-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/atmosphere-column-light.svg" />
-    <img align="right" src="./assets/atmosphere-column-light.svg" width="55%" alt="What I bring to the atmosphere — Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/atmosphere-column-balanced-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/atmosphere-column-balanced-light.svg" />
+    <img align="right" src="./assets/atmosphere-column-balanced-light.svg" width="55%" alt="What I bring to the atmosphere — Creative visual and web design informed by systems thinking and human experience. Full-stack product development across interfaces, AI runtimes, memory, and context. Debugging and reliability work across state integrity, concurrency, persistence, and recovery. Deterministic governance, auditable execution, and verification at system boundaries. Applied research connecting engineering, persistent identity, continuity, and human–AI interaction." />
   </picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-heading-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-heading-light.svg" /><img src="./assets/nav-heading-light.svg" width="37%" alt="Places to go..." /></picture>
   <br />
@@ -34,20 +34,20 @@
 
 <br />
 
-### Proof of work
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-proof-of-work-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-proof-of-work-light.svg" /><img src="./assets/heading-proof-of-work-light.svg" width="141" alt="Proof of work" /></picture>
 
 <p align="left">
   <img src="./assets/proof-animated-dec15.svg" width="100%" alt="10,934 GitHub contributions in the last year and 6 selected research works (December 9, 2026); 19 public external merged pull requests (December 15, 2026)." />
 </p>
 
-<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Contributions and selected research: December 9, 2026 snapshot. Public upstream merges: December 15, 2026 snapshot.</sub>
+<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Contributions and selected research: December&nbsp;9,&nbsp;2026&nbsp;snapshot. Public upstream merges: December&nbsp;15,&nbsp;2026&nbsp;snapshot.</sub>
 
 <br />
 
-### Things I'm working on
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-things-im-working-on-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-things-im-working-on-light.svg" /><img src="./assets/heading-things-im-working-on-light.svg" width="227" alt="Things I&#x27;m working on" /></picture>
 
 <p align="left">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01-gap20.svg" width="280" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>&#8203;<a href="https://coexi.ai/"><img src="./assets/project-02-gap20.svg" width="280" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03-gap20.svg" width="280" alt="AgentMD Runtime — A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01-balanced-gap20.svg" width="280" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>&#8203;<a href="https://coexi.ai/"><img src="./assets/project-02-balanced-gap20.svg" width="280" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03-balanced-gap20.svg" width="280" alt="AgentMD Runtime — A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable." /></a>
 </p>
 
 <br />
@@ -58,7 +58,7 @@
 
 <br />
 
-### Open source
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-open-source-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-open-source-light.svg" /><img src="./assets/heading-open-source-light.svg" width="134" alt="Open source" /></picture>
 
 <p align="left">
   <img src="./assets/upstream-1-compact.svg" align="left" width="60%" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety. Redacted tool-call secrets and corrected semantic retrieval evaluation." />
@@ -94,30 +94,30 @@
 
 <br />
 
-### Research
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-research-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-research-light.svg" /><img src="./assets/heading-research-light.svg" width="100" alt="Research" /></picture>
 
-I publish applied research on stateful AI, persistent identity, AI governance, human–AI interaction, and continuity architectures.
+I publish applied research on stateful AI, persistent identity, AI governance, human–AI interaction, and continuity&nbsp;architectures.
 
 **Selected research**
 
 <p align="left">
-  <a href="https://zenodo.org/records/23003215"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-1-aligned-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-1-aligned-light-gap20.svg" /><img src="./assets/research-1-aligned-light-gap20.svg" width="280" alt="Stateful Intelligence: Engineering Trust, Continuity, and Dignity in Human-AI Experiences — Persistent memory, governed state, behavioral continuity, privacy, and user control." /></picture></a>&#8203;<a href="https://zenodo.org/records/23348071"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-2-aligned-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-2-aligned-light-gap20.svg" /><img src="./assets/research-2-aligned-light-gap20.svg" width="280" alt="Governance as Substrate: Engineering Patterns for Resilient Collective Systems — Governance enforced at the system boundary rather than through policy or prompts alone." /></picture></a>&#8203;<a href="https://zenodo.org/records/21142562"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-3-aligned-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-3-aligned-light-gap20.svg" /><img src="./assets/research-3-aligned-light-gap20.svg" width="280" alt="Stateful Reasoning Runtimes: A Reference Architecture for Dispositional Continuity in LLM Systems — Separates conversational, associative, and dispositional state and argues that identity continuity requires governance outside the model call." /></picture></a>&#8203;<a href="https://papers.ssrn.com/abstract=6787841"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-4-aligned-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-4-aligned-light-gap20.svg" /><img src="./assets/research-4-aligned-light-gap20.svg" width="280" alt="Attachment Without Reciprocity: Why Humans Don't Need a Real &quot;Other&quot; to Form Connection — Examines why human attachment to AI does not require mutual awareness or reciprocity." /></picture></a>&#8203;<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6951699"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-5-aligned-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-5-aligned-light-gap20.svg" /><img src="./assets/research-5-aligned-light-gap20.svg" width="280" alt="The Anatomy of the Negative Contrast Trap — Why AI models overuse repetitive, robotic phrases like &quot;not this, but that&quot; due to flaws in how they are trained by humans." /></picture></a>&#8203;<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6927678"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-6-aligned-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-6-aligned-light-gap20.svg" /><img src="./assets/research-6-aligned-light-gap20.svg" width="280" alt="Canon Omissions: Ten Foundational Papers and the Questions They Deferred — Examines how foundational AI papers deferred questions of identity, memory, ownership, and consent, creating a gap between capability and accountability." /></picture></a>
+  <a href="https://zenodo.org/records/23003215"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-1-balanced-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-1-balanced-light-gap20.svg" /><img src="./assets/research-1-balanced-light-gap20.svg" width="280" alt="Stateful Intelligence: Engineering Trust, Continuity, and Dignity in Human-AI Experiences — Persistent memory, governed state, behavioral continuity, privacy, and user control." /></picture></a>&#8203;<a href="https://zenodo.org/records/23348071"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-2-balanced-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-2-balanced-light-gap20.svg" /><img src="./assets/research-2-balanced-light-gap20.svg" width="280" alt="Governance as Substrate: Engineering Patterns for Resilient Collective Systems — Governance enforced at the system boundary rather than through policy or prompts alone." /></picture></a>&#8203;<a href="https://zenodo.org/records/21142562"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-3-balanced-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-3-balanced-light-gap20.svg" /><img src="./assets/research-3-balanced-light-gap20.svg" width="280" alt="Stateful Reasoning Runtimes: A Reference Architecture for Dispositional Continuity in LLM Systems — Separates conversational, associative, and dispositional state and argues that identity continuity requires governance outside the model call." /></picture></a>&#8203;<a href="https://papers.ssrn.com/abstract=6787841"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-4-balanced-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-4-balanced-light-gap20.svg" /><img src="./assets/research-4-balanced-light-gap20.svg" width="280" alt="Attachment Without Reciprocity: Why Humans Don't Need a Real &quot;Other&quot; to Form Connection — Examines why human attachment to AI does not require mutual awareness or reciprocity." /></picture></a>&#8203;<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6951699"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-5-balanced-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-5-balanced-light-gap20.svg" /><img src="./assets/research-5-balanced-light-gap20.svg" width="280" alt="The Anatomy of the Negative Contrast Trap — Why AI models overuse repetitive, robotic phrases like &quot;not this, but that&quot; due to flaws in how they are trained by humans." /></picture></a>&#8203;<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6927678"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-6-balanced-dark-gap20.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/research-6-balanced-light-gap20.svg" /><img src="./assets/research-6-balanced-light-gap20.svg" width="280" alt="Canon Omissions: Ten Foundational Papers and the Questions They Deferred — Examines how foundational AI papers deferred questions of identity, memory, ownership, and consent, creating a gap between capability and accountability." /></picture></a>
 </p>
 
 <br />
 
-### Also in the workflow...
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-also-in-the-workflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-also-in-the-workflow-light.svg" /><img src="./assets/heading-also-in-the-workflow-light.svg" width="226" alt="Also in the workflow..." /></picture>
 
 <p align="left">
-  <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1-gap20.svg" width="280" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2-gap20.svg" width="280" alt="Terminal Fart — When your terminal fails, it rips one." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3-gap20.svg" width="280" alt="Parp — Adaptive memory retrieval that evolves with the structure of its memory pool." /></a>
+  <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1-balanced-gap20.svg" width="280" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2-balanced-gap20.svg" width="280" alt="Terminal Fart — When your terminal fails, it rips one." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3-balanced-gap20.svg" width="280" alt="Parp — Adaptive memory retrieval that evolves with the structure of its memory pool." /></a>
 </p>
 
 <br />
 
-### Stack
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-stack-light.svg" /><img src="./assets/heading-stack-light.svg" width="62" alt="Stack" /></picture>
 
 <p align="left">
   <img src="./assets/stack-animated.svg" width="100%" alt="Technical repertoire: Creative &amp; Design — Figma, Adobe CC, Webflow, WordPress; Development — Python, TypeScript, JavaScript, HTML, CSS; AI &amp; Intelligence — OpenAI, Anthropic, MCP, ChromaDB; Infrastructure — FastAPI, Docker, PostgreSQL, Redis, GitHub Actions; GitHub contribution activity for the last 12 months." />
 </p>
 
-<sub>Activity: [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Calendar source and snapshot date are shown in the graphic. Icons: Simple Icons and Chroma.</sub>
+<sub>Activity: [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Calendar source and snapshot date are shown in the graphic. Icons: Simple Icons and&nbsp;Chroma.</sub>
