@@ -1,6 +1,6 @@
-### <a name="tionne-smith"></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-tionne-smith-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-tionne-smith-light.svg" /><img src="./assets/heading-tionne-smith-light.svg" width="138" alt="Tionne Smith" /></picture>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-tionne-smith-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-tionne-smith-light.svg" /><img src="./assets/heading-tionne-smith-light.svg" width="138" alt="Tionne Smith" /></picture>
 
-<p align="left">
+<p align="left"><a name="tionne-smith" id="tionne-smith"></a>
   <img src="./assets/signal-matched.svg" width="100%" alt="Creative technologist. Multidisciplinary nerd." />
 </p>
 
@@ -34,9 +34,9 @@
 
 <br />
 
-### <a name="proof-of-work"></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-proof-of-work-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-proof-of-work-light.svg" /><img src="./assets/heading-proof-of-work-light.svg" width="141" alt="Proof of work" /></picture>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-proof-of-work-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-proof-of-work-light.svg" /><img src="./assets/heading-proof-of-work-light.svg" width="141" alt="Proof of work" /></picture>
 
-<p align="left">
+<p align="left"><a name="proof-of-work" id="proof-of-work"></a>
   <img src="./assets/proof-animated-dec15.svg" width="100%" alt="10,934 GitHub contributions in the last year and 6 selected research works (December 9, 2026); 19 public external merged pull requests (December 15, 2026)." />
 </p>
 
@@ -44,9 +44,9 @@
 
 <br />
 
-### <a name="things-im-working-on"></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-things-im-working-on-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-things-im-working-on-light.svg" /><img src="./assets/heading-things-im-working-on-light.svg" width="227" alt="Things I&#x27;m working on" /></picture>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-things-im-working-on-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-things-im-working-on-light.svg" /><img src="./assets/heading-things-im-working-on-light.svg" width="227" alt="Things I&#x27;m working on" /></picture>
 
-<p align="left">
+<p align="left"><a name="things-im-working-on" id="things-im-working-on"></a>
   <a href="https://github.com/electricwolfemarshmallowhypertext/gov-substrate/"><img src="./assets/project-01-balanced-gap20.svg" width="280" alt="Gov-Substrate — Governance Substrate is a runtime layer that enforces what AI agents can access, change, and send—outside the model, at the system boundary." /></a>&#8203;<a href="https://coexi.ai/"><img src="./assets/project-02-balanced-gap20.svg" width="280" alt="Coexi — Stateful AI runtime with persistent identity, deterministic safety. Every interaction builds on the last." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/agentmd-runtime"><img src="./assets/project-03-balanced-gap20.svg" width="280" alt="AgentMD Runtime — A context-governance runtime for AI agents that makes memory, policies, evaluations, and execution receipts executable, validated, versioned, and auditable." /></a>
 </p>
 
@@ -58,9 +58,9 @@
 
 <br />
 
-### <a name="open-source"></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-open-source-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-open-source-light.svg" /><img src="./assets/heading-open-source-light.svg" width="134" alt="Open source" /></picture>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-open-source-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-open-source-light.svg" /><img src="./assets/heading-open-source-light.svg" width="134" alt="Open source" /></picture>
 
-<p align="left">
+<p align="left"><a name="open-source" id="open-source"></a>
   <img src="./assets/upstream-1-compact.svg" align="left" width="60%" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety. Redacted tool-call secrets and corrected semantic retrieval evaluation." />
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84"><img src="./assets/pr-1-84.svg" width="11%" alt="#84" /></a>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/86"><img src="./assets/pr-1-86.svg" width="11%" alt="#86" /></a>
@@ -94,9 +94,9 @@
 
 <br />
 
-### <a name="research"></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-research-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-research-light.svg" /><img src="./assets/heading-research-light.svg" width="100" alt="Research" /></picture>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-research-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-research-light.svg" /><img src="./assets/heading-research-light.svg" width="100" alt="Research" /></picture>
 
-I publish applied research on stateful AI, persistent identity, AI governance, human–AI interaction, and continuity&nbsp;architectures.
+<a name="research" id="research"></a>I publish applied research on stateful AI, persistent identity, AI governance, human–AI interaction, and continuity&nbsp;architectures.
 
 **Selected research**
 
@@ -106,17 +106,17 @@ I publish applied research on stateful AI, persistent identity, AI governance, h
 
 <br />
 
-### <a name="also-in-the-workflow"></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-also-in-the-workflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-also-in-the-workflow-light.svg" /><img src="./assets/heading-also-in-the-workflow-light.svg" width="226" alt="Also in the workflow..." /></picture>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-also-in-the-workflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-also-in-the-workflow-light.svg" /><img src="./assets/heading-also-in-the-workflow-light.svg" width="226" alt="Also in the workflow..." /></picture>
 
-<p align="left">
+<p align="left"><a name="also-in-the-workflow" id="also-in-the-workflow"></a>
   <a href="https://github.com/electricwolfemarshmallowhypertext/Yare"><img src="./assets/workflow-1-balanced-gap20.svg" width="280" alt="Yare — Shared work memory that preserves evidence across AI agent handoffs." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/terminalfart"><img src="./assets/workflow-2-balanced-gap20.svg" width="280" alt="Terminal Fart — When your terminal fails, it rips one." /></a>&#8203;<a href="https://github.com/electricwolfemarshmallowhypertext/parp"><img src="./assets/workflow-3-balanced-gap20.svg" width="280" alt="Parp — Adaptive memory retrieval that evolves with the structure of its memory pool." /></a>
 </p>
 
 <br />
 
-### <a name="stack"></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-stack-light.svg" /><img src="./assets/heading-stack-light.svg" width="62" alt="Stack" /></picture>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-stack-light.svg" /><img src="./assets/heading-stack-light.svg" width="62" alt="Stack" /></picture>
 
-<p align="left">
+<p align="left"><a name="stack" id="stack"></a>
   <img src="./assets/stack-animated.svg" width="100%" alt="Technical repertoire: Creative &amp; Design — Figma, Adobe CC, Webflow, WordPress; Development — Python, TypeScript, JavaScript, HTML, CSS; AI &amp; Intelligence — OpenAI, Anthropic, MCP, ChromaDB; Infrastructure — FastAPI, Docker, PostgreSQL, Redis, GitHub Actions; GitHub contribution activity for the last 12 months." />
 </p>
 
