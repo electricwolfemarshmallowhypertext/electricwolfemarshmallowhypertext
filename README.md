@@ -5,7 +5,7 @@
 </p>
 
 <p align="left">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark-two-line-20plus.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/intro-light-two-line-20plus.svg" /><img src="./assets/intro-light-two-line-20plus.svg" width="720" alt="My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development. I design human experiences and engineer the intelligent systems behind them. 20+ years maintaining enterprise web experiences, delivering production projects, and building internal tools that improve operational workflows." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark-20plus-clean.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/intro-light-20plus-clean.svg" /><img src="./assets/intro-light-20plus-clean.svg" width="720" alt="My work spans digital experiences: creative visual/web design, AI systems, memory, context, governance, and full-stack product development. 20+ years maintaining enterprise web experiences, delivering production projects, and building internal tools that improve operational workflows." /></picture>
 </p>
 
 <br />
