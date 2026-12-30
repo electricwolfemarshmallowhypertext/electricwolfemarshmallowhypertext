@@ -89,7 +89,7 @@ def render(calendar, stack):
 
 def main():
     assets = ROOT / "assets"
-    stack_path = assets / "stack-animated.svg"
+    stack_path = assets / "stack-animated-dec15-refresh.svg"
     stack = render(fetch_calendar(), stack_path.read_text())
     stack_path.write_text(stack)
 
