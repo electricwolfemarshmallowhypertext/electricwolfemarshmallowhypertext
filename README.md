@@ -33,10 +33,10 @@
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-proof-of-work-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-proof-of-work-light.svg" /><img src="./assets/heading-proof-of-work-light.svg" width="141" alt="Proof of work" /></picture>
 
 <p align="left"><a name="proof-of-work" id="proof-of-work"></a>
-  <img src="./assets/proof-animated-dec15-refresh.svg" width="100%" alt="11,030 GitHub contributions in the last year and 6 selected research works; 19 public external merged pull requests, including 9 Microsoft merges (December 15, 2026)." />
+  <img src="./assets/proof-animated-dec15-refresh.svg" width="100%" alt="11,030 GitHub contributions in the last year and 6 selected research works; 23 public external merged pull requests, including 9 Microsoft merges (January 1, 2027; contributions and research snapshot December 15, 2026)." />
 </p>
 
-<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Contributions, selected research and public upstream merges: December&nbsp;15,&nbsp;2026&nbsp;snapshot.</sub>
+<sub>Sources: [Public upstream merges](https://github.com/search?q=author%3Aelectricwolfemarshmallowhypertext+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aelectricwolfemarshmallowhypertext&amp;type=pullrequests) · [GitHub contribution history](https://github.com/electricwolfemarshmallowhypertext#contributions) · Selected research below. Contributions and selected research: December&nbsp;15,&nbsp;2026&nbsp;snapshot. Public upstream merges: January&nbsp;1,&nbsp;2027.</sub>
 
 <br />
 
@@ -59,7 +59,7 @@
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-open-source-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-open-source-light.svg" /><img src="./assets/heading-open-source-light.svg" width="134" alt="Open source" /></picture>
 
 <p align="left"><a name="open-source" id="open-source"></a>
-  <picture><source media="(min-width: 1280px)" srcset="./assets/upstream-1-compact-decision-8-desktop.svg" /><img src="./assets/upstream-1-compact-decision-8-mobile.svg" align="left" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety. Redacted tool-call secrets and corrected semantic retrieval evaluation. Engineering decision: Use a new deletion marker instead of comparing timestamps. Recreated sessions can save; stale instances cannot bring deleted data back." /></picture>
+  <picture><source media="(min-width: 1280px)" srcset="./assets/upstream-1-compact-decision-8-desktop.svg" /><img src="./assets/upstream-1-compact-decision-8-mobile.svg" align="left" alt="TokenMizer — Memory, persistence &amp; session recovery. Preserved tool-call data, fixed missed changes to AI memory, and ensured sessions resume with the latest saved state. Fixed session recreation after deletion and PDF metadata type safety. Redacted tool-call secrets and corrected semantic retrieval evaluation. Added graph-memory export/import, distinguished checkpoint read failures from empty history (issue #111), and added two-hop impact analysis and decision-review suggestions. Engineering decision: Use a new deletion marker instead of comparing timestamps. Recreated sessions can save; stale instances cannot bring deleted data back." /></picture>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/84"><img src="./assets/pr-1-84-dragon.svg" alt="#84" /></a>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/86"><img src="./assets/pr-1-86-dragon.svg" alt="#86" /></a>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/97"><img src="./assets/pr-1-97-dragon.svg" alt="#97" /></a>
@@ -68,6 +68,9 @@
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/104"><img src="./assets/pr-1-104-dragon.svg" alt="#104" /></a>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/106"><img src="./assets/pr-1-106-dragon.svg" alt="#106" /></a>
   <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/107"><img src="./assets/pr-1-107-dragon.svg" alt="#107" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/110"><img src="./assets/pr-1-110-dragon.svg" alt="#110" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/112"><img src="./assets/pr-1-112-dragon.svg" alt="#112 (resolves issue #111)" /></a>
+  <a href="https://github.com/Shweta-Mishra-ai/tokenmizer/pull/113"><img src="./assets/pr-1-113-dragon.svg" alt="#113" /></a>
   <br clear="both" />
 </p>
 
